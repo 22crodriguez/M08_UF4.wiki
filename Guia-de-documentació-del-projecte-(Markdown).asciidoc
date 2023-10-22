@@ -247,13 +247,10 @@ Underscores
 
 They can't be added directly but you can add an image with a link to the video like this:
     
-    <a href="http://www.youtube.com/watch?feature=player_embedded&v=YOUTUBE_VIDEO_ID_HERE
-    " target="_blank"><img src="http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg" 
-    alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
+    ifdef::env-github[]
+image:https://i.ytimg.com/vi/0MRhrYNGp6o/sddefault.jpg[link=https://www.youtube.com/watch?v=0MRhrYNGp6o]
+endif::[]
     
-
-Or, in pure Markdown, but losing the image sizing and border:
-
 ifdef::env-github[]
 image:https://i.ytimg.com/vi/0MRhrYNGp6o/sddefault.jpg[link=https://www.youtube.com/watch?v=0MRhrYNGp6o]
 endif::[]
