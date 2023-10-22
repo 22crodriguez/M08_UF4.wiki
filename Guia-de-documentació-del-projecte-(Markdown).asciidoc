@@ -1,0 +1,258 @@
+# Headers
+
+    # H1
+    ## H2
+    ### H3
+    #### H4
+    ##### H5
+    ###### H6
+
+    Alternatively, for H1 and H2, an underline-ish style:
+
+        Alt-H1
+        ======
+
+        Alt-H2
+        ------
+    
+# H1
+## H2
+### H3
+#### H4
+##### H5
+###### H6
+
+    Alternatively, for H1 and H2, an underline-ish style:
+
+
+Alt-H1
+======
+Alt-H2
+------
+
+
+# Emphasis
+
+    Emphasis, aka italics, with *asterisks* or _underscores_.
+
+    Strong emphasis, aka bold, with **asterisks** or __underscores__.
+
+    Combined emphasis with **asterisks and _underscores_**.
+
+    Strikethrough uses two tildes. ~~Scratch this.~~
+        
+    Emphasis, aka italics, with *asterisks* or _underscores_.
+    
+    That technology is [line-through]#crap# not perfect.
+    
+    
+
+Strong emphasis, aka bold, with **asterisks** or __underscores__.
+
+Combined emphasis with **asterisks and _underscores_**.
+
+That technology is [line-through]#crap# not perfect.
+
+Emphasis, aka italics, with *asterisks* or _underscores_.
+
+#  Lists
+
+(In this example, leading and trailing spaces are shown with with dots: ⋅)
+
+====
+1. First ordered list item
+2. Another item
+⋅⋅* Unordered sub-list. 
+1. Actual numbers don't matter, just that it's a number
+⋅⋅1. Ordered sub-list
+4. And another item.
+    
+
+⋅⋅⋅You can have properly indented paragraphs within list items. Notice the blank line above, and the leading spaces (at least one, but we'll use three here to also align the raw Markdown).
+
+⋅⋅⋅To have a line break without a paragraph, you will need to use two trailing spaces.⋅⋅
+⋅⋅⋅Note that this line is separate, but within the same paragraph.⋅⋅
+⋅⋅⋅(This is contrary to the typical GFM line break behaviour, where trailing spaces are not required.)
+
+* Unordered list can use asterisks
+- Or minuses
++ Or pluses
+====
+    
+1. First ordered list item
+2. Another item
+⋅⋅* Unordered sub-list. 
+1. Actual numbers don't matter, just that it's a number
+⋅⋅1. Ordered sub-list
+4. And another item.
+    
+
+⋅⋅⋅You can have properly indented paragraphs within list items. Notice the blank line above, and the leading spaces (at least one, but we'll use three here to also align the raw Markdown).
+
+⋅⋅⋅To have a line break without a paragraph, you will need to use two trailing spaces.⋅⋅
+⋅⋅⋅Note that this line is separate, but within the same paragraph.⋅⋅
+⋅⋅⋅(This is contrary to the typical GFM line break behaviour, where trailing spaces are not required.)
+
+* Unordered list can use asterisks
+- Or minuses
++ Or pluses
+
+# Links
+
+    https://www.google.com[I'm an inline-style link]
+
+    https://www.google.com[I'm an inline-style link with title]
+    
+    https://www.mozilla.org/es-ES/)[I'm a reference-style link]
+    
+https://www.google.com[I'm an inline-style link]
+
+https://www.google.com[I'm an inline-style link with title]
+    
+https://www.mozilla.org/es-ES/[I'm a reference-style link]
+    
+
+
+#  Images
+
+        Here's our logo (hover to see the title text):
+    
+        image::https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png[Logo Title Text 1]    
+
+Here's our logo (hover to see the title text):
+    
+Inline-style:
+
+image::https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png[Logo Title Text 1]
+
+    
+# Footnotes
+    
+Footnotes aren't part of the core Markdown spec, but they supported by GFM.
+
+    Here is a simple footnote[^1].
+
+    A footnote can also have multiple lines[^2].  
+
+    You can also use words, to fit your writing style more closely[^note].
+
+    [^1]: My reference.
+    [^2]: Every new line should be prefixed with 2 spaces.  
+    This allows you to have a footnote with multiple lines.
+    [^note]:
+    Named footnotes will still render with numbers instead of the text but allow easier identification and linking.  
+    This footnote also has been made with a different syntax using 4 spaces for new lines.
+    
+
+    Renders to:
+    
+
+My reference.footnote:[1]
+
+Every new line should be prefixed with 2 spaces. This allows you to have a footnote with multiple lines..footnote:[2]
+
+# Tables
+
+Tables aren't part of the core Markdown spec, but they are part of GFM and Markdown Here supports them. They are an easy way of adding tables to your email -- a task that would otherwise require copy-pasting from another application.
+
+    Colons can be used to align columns.
+
+    | Tables        | Are           | Cool  |
+    | ------------- |:-------------:| -----:|
+    | col 3 is      | right-aligned | $1600 |
+    | col 2 is      | centered      |   $12 |
+    | zebra stripes | are neat      |    $1 |
+
+    There must be at least 3 dashes separating each header cell.
+    The outer pipes (|) are optional, and you don't need to make the 
+    raw Markdown line up prettily. You can also use inline Markdown.
+
+    Markdown | Less | Pretty
+    --- | --- | --- 
+    *Still* | `renders` | **nicely**
+    1 | 2 | 3   
+
+    Colons can be used to align columns.
+
+|===
+
+| Tables        | Are           | Cool  
+| ------------- |:-------------:| -----:
+| col 3 is      | right-aligned | $1600 
+| col 2 is      | centered      |   $12 
+| zebra stripes | are neat      |    $1 
+
+|===
+
+
+There must be at least 3 dashes separating each header cell. The outer pipes (|) are optional, and you don't need to make the raw Markdown line up prettily. You can also use inline Markdown.
+
+|===
+|Markdown | Less | Pretty
+
+|*Still* | `renders` | **nicely**
+|1 | 2 | 3
+|===
+    
+
+# Blockquotes
+
+    > Blockquotes are very handy in email to emulate reply text.
+    > This line is part of the same quote.
+
+    Quote break.
+
+    > This is a very long line that will still be quoted properly when it wraps. Oh boy let's keep writing to make sure this is long enough to actually wrap for everyone. Oh, you can *put* **Markdown** into a blockquote. 
+    
+
+> Blockquotes are very handy in email to emulate reply text. 
+    
+> This line is part of the same quote.
+
+Quote break.
+
+> This is a very long line that will still be quoted properly when it wraps. Oh boy let's keep writing to make sure this is long enough to actually wrap for everyone. Oh, you can put Markdown into a blockquote.
+
+# Horizontal Rule   
+
+    Three or more...
+
+    ---
+
+    Hyphens
+
+    ***
+
+    Asterisks
+
+    ___
+
+    Underscores 
+    
+Three or more...
+
+---
+
+Hyphens
+
+***
+
+Asterisks
+
+___
+
+Underscores
+
+# YouTube Videos
+
+They can't be added directly but you can add an image with a link to the video like this:
+    
+    <a href="http://www.youtube.com/watch?feature=player_embedded&v=YOUTUBE_VIDEO_ID_HERE
+    " target="_blank"><img src="http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg" 
+    alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
+    
+
+Or, in pure Markdown, but losing the image sizing and border:
+
+video::https://www.youtube.com/watch?v=xHwtEOcHAU0&ab[]
+
