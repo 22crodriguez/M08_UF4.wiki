@@ -256,5 +256,5 @@ Or, in pure Markdown, but losing the image sizing and border:
 
 video::https://www.youtube.com/watch?v=xHwtEOcHAU0&ab[https://www.youtube.com/watch?v=xHwtEOcHAU0&ab]
 ifdef::env-github[]
-image:https://img.youtube.com/vi/rAteGra5-xM/maxresdefault.jpg[link=https://www.youtube.com/watch?v=xHwtEOcHAU0&ab]
+image:https://img.youtube.com/vi/xHwtEOcHAU0&ab[link=https://www.youtube.com/watch?v=xHwtEOcHAU0&ab]
 endif::[]
