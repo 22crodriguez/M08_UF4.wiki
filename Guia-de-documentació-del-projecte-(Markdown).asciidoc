@@ -255,5 +255,5 @@ They can't be added directly but you can add an image with a link to the video l
 Or, in pure Markdown, but losing the image sizing and border:
 
 ifdef::env-github[]
-image:https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D0MRhrYNGp6o&psig=AOvVaw3O2WTdbMJbF9xK49WP0Z4i&ust=1698061432730000&source=images&cd=vfe&opi=89978449&ved=0CA8QjRxqFwoTCIC9-IbKiYIDFQAAAAAdAAAAABAD[link=https://www.youtube.com/watch?v=0MRhrYNGp6o]
+image:https://i.ytimg.com/vi/0MRhrYNGp6o/sddefault.jpg[link=https://www.youtube.com/watch?v=0MRhrYNGp6o]
 endif::[]
