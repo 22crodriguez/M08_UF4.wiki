@@ -254,5 +254,4 @@ They can't be added directly but you can add an image with a link to the video l
 
 Or, in pure Markdown, but losing the image sizing and border:
 
-video::https://www.youtube.com/watch?v=xHwtEOcHAU0&ab[]
-
+video::https://www.youtube.com/watch?v=xHwtEOcHAU0&ab[https://www.youtube.com/watch?v=xHwtEOcHAU0&ab]
