@@ -251,4 +251,6 @@ They can't be added directly but you can add an image with a link to the video l
 image:https://i.ytimg.com/vi/0MRhrYNGp6o/sddefault.jpg[link=https://www.youtube.com/watch?v=0MRhrYNGp6o]
 endif::[]
     
-video:: https://www.youtube.com/watch?v=0MRhrYNGp6o
+ifdef::env-github[]
+image:https://i.ytimg.com/vi/0MRhrYNGp6o/sddefault.jpg[link=https://www.youtube.com/watch?v=0MRhrYNGp6o]
+endif::[]
